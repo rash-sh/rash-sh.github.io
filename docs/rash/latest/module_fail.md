@@ -40,7 +40,7 @@ check_mode:
 
 - name: Fail with templated message
   fail:
-    msg: "Unsupported architecture: {{ rash.arch }}"
+    msg: "Script {{ rash.path }} cannot continue"
 ```
 
 {% endraw %}
