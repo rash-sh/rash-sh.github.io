@@ -53,37 +53,37 @@ check_mode:
     indexes:
       - key: { email: 1 }
         unique: true
-      - key: { created_at: -1 
-///         name: idx_created_at
-///
-/// - name: Create collection with validator
-///   mongodb_collection:
-///     name: users
-///     database: myapp
-///     state: present
-///     validator:
-///       $jsonSchema:
-///         required: ["email"]
-///         properties:
-///           email:
-///             bsonType: "string"
-///     validation_level: strict
-///     validation_action: error
-///
-/// - name: Create collection with collation
-///   mongodb_collection:
-///     name: users
-///     database: myapp
-///     state: present
-///     collation:
-///       locale: en
-///       strength: 2
-///
-/// - name: Drop a collection
-///   mongodb_collection:
-///     name: logs
-///     database: myapp
-///     state: absent
-/// ```}
+      - key: { created_at: -1 }
+        name: idx_created_at
+
+- name: Create collection with validator
+  mongodb_collection:
+    name: users
+    database: myapp
+    state: present
+    validator:
+      $jsonSchema:
+        required: ["email"]
+        properties:
+          email:
+            bsonType: "string"
+    validation_level: strict
+    validation_action: error
+
+- name: Create collection with collation
+  mongodb_collection:
+    name: users
+    database: myapp
+    state: present
+    collation:
+      locale: en
+      strength: 2
+
+- name: Drop a collection
+  mongodb_collection:
+    name: logs
+    database: myapp
+    state: absent
+```
 
 {% endraw %}

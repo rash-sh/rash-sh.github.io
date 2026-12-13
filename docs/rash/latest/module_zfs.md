@@ -40,7 +40,7 @@ check_mode:
       mountpoint: legacy
       canmount: on
       encryption: aes-256-gcm
-      keylocation: file:etc/zfs/zfs-key
+      keylocation: file:///etc/zfs/zfs-key
       keyformat: passphrase
 
 - name: Create dataset with compression

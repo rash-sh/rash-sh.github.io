@@ -35,36 +35,36 @@ check_mode:
 | exclude     |          | string  |                   | Exclude specific packages from this repository.                                                |
 | includepkgs |          | string  |                   | Include only specific packages from this repository.                                           |
 
-{$include_doc /// ## Examples
-///
-/// ```yaml
-/// - name: Add EPEL repository
-///   yum_repository:
-///     name: epel
-///     description: EPEL YUM repo
-///     baseurl: https://download.fedoraproject.org/pub/epel/$releasever/$basearch/
-///     gpgcheck: true
-///     gpgkey: https://download.fedoraproject.org/pub/epel/RPM-GPG-KEY-EPEL-$releasever
-///
-/// - name: Add repository with multiple baseurls
-///   yum_repository:
-///     name: myrepo
-///     description: My Custom Repository
-///     baseurl:
-///       - http://mirror1.example.com/repo/
-///       - http://mirror2.example.com/repo/
-///
-/// - name: Remove old repository
-///   yum_repository:
-///     name: old-repo
-///     state: absent
-///
-/// - name: Disable a repository
-///   yum_repository:
-///     name: epel
-///     description: EPEL YUM repo
-///     baseurl: https://download.fedoraproject.org/pub/epel/$releasever/$basearch/
-///     enabled: false
-/// ```}
+## Examples
+
+```yaml
+- name: Add EPEL repository
+  yum_repository:
+    name: epel
+    description: EPEL YUM repo
+    baseurl: https://download.fedoraproject.org/pub/epel/$releasever/$basearch/
+    gpgcheck: true
+    gpgkey: https://download.fedoraproject.org/pub/epel/RPM-GPG-KEY-EPEL-$releasever
+
+- name: Add repository with multiple baseurls
+  yum_repository:
+    name: myrepo
+    description: My Custom Repository
+    baseurl:
+      - http://mirror1.example.com/repo/
+      - http://mirror2.example.com/repo/
+
+- name: Remove old repository
+  yum_repository:
+    name: old-repo
+    state: absent
+
+- name: Disable a repository
+  yum_repository:
+    name: epel
+    description: EPEL YUM repo
+    baseurl: https://download.fedoraproject.org/pub/epel/$releasever/$basearch/
+    enabled: false
+```
 
 {% endraw %}

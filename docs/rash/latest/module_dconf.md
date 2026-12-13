@@ -47,7 +47,7 @@ check_mode:
 - name: Set string value
   dconf:
     key: "/org/gnome/desktop/background/picture-uri"
-    value: "'file:usr/share/backgrounds/gnome/adwaita-day.jpg'"
+    value: "'file:///usr/share/backgrounds/gnome/adwaita-day.jpg'"
 ```
 
 {% endraw %}
